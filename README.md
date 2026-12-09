@@ -44,6 +44,13 @@ Plugin de WordPress para el Área de Familias del Colegio Casa de la Virgen (`fa
 - Las reservas se guardan en el Área de Profesores, que envía los correos (tutor/a, Secretaría y confirmación a la familia; textos en sus *Avisos*) y las muestra en su backend, en la pestaña *Reservas* de cada tutor/a y en el listado de cocina.
 - **Portería** puede reservar desde el Área de Profesores cualquier servicio para cualquier familia (cuando lo piden en persona o por teléfono). Para que use los mismos servicios, horarios y preguntas, esta web le envía la configuración de los servicios y los días sin clase al guardar *Reservas de servicios* (y cada hora, si algo ha cambiado). Esas reservas aparecen también en el panel de la familia, con *Reservada por: Portería*. Requiere el Área de Profesores 1.15.0 o posterior.
 
+### Vídeos de los eventos (pestaña Vídeos del panel)
+- Las actuaciones y eventos del colegio (listas ocultas de YouTube) se gestionan y publican en el **Área de Profesores** (cuentas de Comunicación); aquí se **leen** con `GET /videos` y se muestran en la pestaña **Vídeos** del panel.
+- Todas las familias ven todos los eventos, por curso escolar, con buscador y categorías; arriba salen destacadas **«Las actuaciones de vuestros hijos»** (según el curso marcado en cada vídeo) y la pestaña muestra cuántos eventos nuevos no han abierto.
+- Reproductor sin cookies de seguimiento (`youtube-nocookie.com`) y **aviso de uso responsable** la primera vez.
+- Caché de 10 minutos; si el Área de Profesores no responde se muestra la última copia (sin destacados). Al abrir un evento se avisa al Área de Profesores para las estadísticas.
+- Enlace directo: `#videos`. Requiere el Área de Profesores 1.34.0 o posterior.
+
 ### Nuevas familias: solicitud de matrícula online (Área Familias › Nuevas familias)
 - Las familias que todavía **no tienen cuenta del colegio** ven en la pantalla de acceso el botón *«¿Sois una familia nueva? Solicitad aquí la matrícula»* (solo mientras el plazo está abierto).
 - Lleva a una **página pública** (aunque esté activado *Restringir toda la web*) con el formulario por pasos de las tres hojas de papel: **alumnos** (varios hermanos a la vez; el curso se propone solo por el año de nacimiento), **padres o tutores**, **residencia y familia** (convivientes, hermanos en el centro, padres separados que necesitan dos cuentas), **datos económicos SEPA** (o pago por ventanilla), **información y autorizaciones** y envío.
@@ -69,5 +76,6 @@ Plugin de WordPress para el Área de Familias del Colegio Casa de la Virgen (`fa
 ## Conexión con el Área de Profesores
 
 - `GET https://profesores.casadelavirgen.es/?rest_route=/area-profesores/v1/espacios-aula` con la cabecera `X-Area-Key: <clave>`.
+- También `GET …/videos?email=` y `POST …/videos/visto` para la pestaña Vídeos.
 - Solo devuelve los datos de la página de espacios (nombre del curso, promoción, enlace al espacio y tutor/a). Nunca devuelve los webhooks.
 - La clave se puede regenerar o desactivar en el Área de Profesores en cualquier momento.

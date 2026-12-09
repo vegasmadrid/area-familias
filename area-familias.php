@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Área Familias - Colegio Casa de la Virgen
- * Description: Área de Familias del Colegio Casa de la Virgen: acceso solo con la cuenta del colegio (@casadelavirgen.es), páginas de inicio y de login, espacios de aula de Google Chat leídos del Área de Profesores y solicitud de matrícula online para las familias nuevas.
- * Version:     1.11.0
+ * Description: Área de Familias del Colegio Casa de la Virgen: acceso solo con la cuenta del colegio (@casadelavirgen.es), páginas de inicio y de login, espacios de aula de Google Chat y vídeos de los eventos leídos del Área de Profesores y solicitud de matrícula online para las familias nuevas.
+ * Version:     1.12.0
  * Author:      Colegio Casa de la Virgen
  * Text Domain: area-familias
  * Requires PHP: 7.4
@@ -12,7 +12,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('AREA_FAMILIAS_VERSION', '1.11.0');
+define('AREA_FAMILIAS_VERSION', '1.12.0');
 define('AREA_FAMILIAS_DIR', plugin_dir_path(__FILE__));
 define('AREA_FAMILIAS_URL', plugin_dir_url(__FILE__));
 
@@ -23,6 +23,7 @@ require_once AREA_FAMILIAS_DIR . 'includes/class-af-espacios.php';
 require_once AREA_FAMILIAS_DIR . 'includes/class-af-paginas.php';
 require_once AREA_FAMILIAS_DIR . 'includes/class-af-panel.php';
 require_once AREA_FAMILIAS_DIR . 'includes/class-af-reservas.php';
+require_once AREA_FAMILIAS_DIR . 'includes/class-af-videos.php';
 require_once AREA_FAMILIAS_DIR . 'includes/class-af-matricula-textos.php';
 require_once AREA_FAMILIAS_DIR . 'includes/class-af-matricula.php';
 
@@ -33,6 +34,7 @@ AF_Espacios::get_instance();
 AF_Paginas::get_instance();
 AF_Panel::get_instance();
 AF_Reservas::get_instance();
+AF_Videos::get_instance();
 AF_Matricula::get_instance();
 
 // Admin styles (only on the plugin screens).

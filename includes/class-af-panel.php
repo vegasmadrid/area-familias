@@ -11,6 +11,7 @@
  *   family marked in the enrolment). Giving it is immediate; withdrawing it stays
  *   "En revisión" until Secretaría confirms it in the Área de Profesores.
  * - Espacios de aula: Google Chat spaces of every class.
+ * - Vídeos: videos of the school events (AF_Videos), the children's first.
  * - Reservar un servicio (AF_Reservas) and Enlaces de interés.
  *
  * The data lives in the Área de Profesores and is read through its API with the
@@ -210,6 +211,9 @@ class AF_Panel {
             }
         }
         $mantenimiento = AF_Acceso::en_mantenimiento();
+
+        // Vídeos de los eventos (from the Área de Profesores).
+        $videos = AF_Videos::render_seccion($user);
 
         // Espacios de aula, as one more option of the panel.
         $espacios_html = AF_Espacios::render_pagina();

@@ -25,6 +25,7 @@ $afa_secciones = array(
     'autorizaciones' => __('Autorizaciones (imagen y AMPA)', 'area-familias'),
     'reservar'  => __('Reservar un servicio', 'area-familias'),
     'reservas'  => __('Ver o anular mis reservas', 'area-familias'),
+    'videos'    => __('Vídeos de los eventos', 'area-familias'),
     'espacios'  => __('Espacios de aula (Google Chat)', 'area-familias'),
     'enlaces'   => __('Enlaces de interés', 'area-familias'),
     'dudas'     => __('Preguntas frecuentes', 'area-familias'),
@@ -122,6 +123,16 @@ $afa_h = function ($k) use ($afa_secciones, $afa_n) {
             <li><?php esc_html_e('Junto a «Reservar un servicio» sale un número con las reservas que tienes pendientes.', 'area-familias'); ?></li>
         </ul>
         <?php $afa_fig('mis-reservas', __('«Mis reservas»: las próximas, con el botón para anularlas.', 'area-familias')); ?>
+    </section>
+
+    <section class="afa-sec" id="ayuda-videos">
+        <?php $afa_h('videos'); ?>
+        <p><?php esc_html_e('En «Vídeos» están los vídeos de las actuaciones y eventos del colegio (Navidad, fin de curso, graduaciones…), ordenados por cursos escolares. Arriba salen destacadas las actuaciones de vuestros hijos, también las de cursos anteriores.', 'area-familias'); ?></p>
+        <ol>
+            <li><?php esc_html_e('Pulsa en un evento para abrirlo. Los vídeos pasan solos de uno al siguiente; también puedes elegir uno de la lista o usar «Anterior» y «Siguiente».', 'area-familias'); ?></li>
+            <li><?php esc_html_e('Con el buscador puedes encontrar un evento o un curso (por ejemplo, «3 años»). Los eventos que todavía no habéis abierto llevan la etiqueta «Nuevo».', 'area-familias'); ?></li>
+        </ol>
+        <p class="afa-nota"><?php esc_html_e('Los vídeos son solo para uso familiar: en ellos salen otros niños y niñas. Por favor, no los descarguéis, compartáis ni publiquéis en redes sociales.', 'area-familias'); ?></p>
     </section>
 
     <section class="afa-sec" id="ayuda-espacios">
