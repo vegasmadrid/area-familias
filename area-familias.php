@@ -5,6 +5,8 @@
  * Version:     1.12.0
  * Author:      Colegio Casa de la Virgen
  * Text Domain: area-familias
+ * GitHub Plugin URI: vegasmadrid/-rea-familias
+ * Primary Branch: main
  * Requires PHP: 7.4
  */
 
