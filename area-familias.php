@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Área Familias - Colegio Casa de la Virgen
  * Description: Área de Familias del Colegio Casa de la Virgen: acceso solo con la cuenta del colegio (@casadelavirgen.es), páginas de inicio y de login, espacios de aula de Google Chat y vídeos de los eventos leídos del Área de Profesores y solicitud de matrícula online para las familias nuevas.
- * Version:     1.12.0
+ * Version:     1.12.1
  * Author:      Colegio Casa de la Virgen
  * Text Domain: area-familias
  * GitHub Plugin URI: vegasmadrid/area-familias
@@ -14,7 +14,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('AREA_FAMILIAS_VERSION', '1.12.0');
+define('AREA_FAMILIAS_VERSION', '1.12.1');
 define('AREA_FAMILIAS_DIR', plugin_dir_path(__FILE__));
 define('AREA_FAMILIAS_URL', plugin_dir_url(__FILE__));
 
